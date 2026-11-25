@@ -1,54 +1,36 @@
-\# Advanced Jest Unit Testing – Practical Laboratory
+# Advanced Jest Unit Testing – Practical Laboratory
 
+**Course:** Software Component Development / Jest Unit Testing
 
+**Project:** University Testing Lab
 
-\*\*Course:\*\* Software Component Development / Jest Unit Testing  
+**Repository:** [Jest Unit Testing – Group 4](https://github.com/kura458/Jest-Unit-Testing-Group4)
 
-\*\*Project:\*\* University Testing Lab  
+## 1. Project Overview
 
-\*\*Repository:\*\* \[Jest Unit Testing – Group 4](https://github.com/kura458/Jest-Unit-Testing-Group4)
-
-
-
-\## 1. Project Overview
-
-
-
-This project implements and tests university student-management scenarios using \*\*Jest\*\*, a JavaScript testing framework.
-
-
+This project implements and tests university student-management scenarios using **Jest**, a JavaScript testing framework.
 
 The laboratory covers unit testing, input validation, stateful classes, array processing, mocking, lifecycle hooks, data-driven testing, code coverage, regression testing, and mutation testing.
 
-
-
 The objective is to improve software quality by identifying defects, validating expected behavior, measuring test coverage, and evaluating the effectiveness of test cases.
 
+## 2. Technologies Used
 
+- JavaScript (ES Modules)
 
-\## 2. Technologies Used
+- Node.js
 
+- npm
 
+- Jest 30.5.2
 
-\- JavaScript (ES Modules)
+- Stryker Mutator
 
-\- Node.js
+- HTML and LCOV coverage reports
 
-\- npm
+- Git and GitHub
 
-\- Jest 30.5.2
-
-\- Stryker Mutator
-
-\- HTML and LCOV coverage reports
-
-\- Git and GitHub
-
-
-
-\## 3. Project Structure
-
-
+## 3. Project Structure
 
 ```text
 
@@ -144,11 +126,7 @@ Jest-Unit-Testing/
 
 ```
 
-
-
-\## 4. Laboratory Questions
-
-
+## 4. Laboratory Questions
 
 | Question | Topic | Main testing techniques |
 
@@ -182,15 +160,9 @@ Jest-Unit-Testing/
 
 | Q14 | Mutation Score Improvement | Mutation analysis, targeted tests, score comparison |
 
-
-
-\## 5. Installation and Setup
-
-
+## 5. Installation and Setup
 
 Clone the repository:
-
-
 
 ```bash
 
@@ -198,11 +170,7 @@ git clone https://github.com/kura458/Jest-Unit-Testing-Group4.git
 
 ```
 
-
-
 Navigate to the project:
-
-
 
 ```bash
 
@@ -210,11 +178,7 @@ cd Jest-Unit-Testing-Group4
 
 ```
 
-
-
 Install dependencies:
-
-
 
 ```bash
 
@@ -222,15 +186,9 @@ npm install
 
 ```
 
-
-
-\## 6. Running the Tests
-
-
+## 6. Running the Tests
 
 Run the main Jest test suite:
-
-
 
 ```bash
 
@@ -238,11 +196,7 @@ npm test
 
 ```
 
-
-
 Run an individual test file:
-
-
 
 ```bash
 
@@ -250,31 +204,19 @@ npm test -- --runTestsByPath tests/unit/grading.test.js
 
 ```
 
-
-
 Run the standalone Q2 submission tests:
-
-
 
 ```bash
 
-node --experimental-vm-modules ./node\_modules/jest/bin/jest.js --runInBand --testPathIgnorePatterns="/node\_modules/|stryker-tmp|reports" --runTestsByPath Q2-Submission/grading.test.js
+node --experimental-vm-modules ./node_modules/jest/bin/jest.js --runInBand --testPathIgnorePatterns="/node_modules/|stryker-tmp|reports" --runTestsByPath Q2-Submission/grading.test.js
 
 ```
 
-
-
 The Q2 submission directory is excluded from the normal Jest discovery configuration, so its tests are run separately.
 
-
-
-\## 7. Code Coverage
-
-
+## 7. Code Coverage
 
 Generate coverage reports:
-
-
 
 ```bash
 
@@ -282,11 +224,7 @@ npm run test:coverage
 
 ```
 
-
-
 Open the HTML coverage report:
-
-
 
 ```bash
 
@@ -294,15 +232,9 @@ start coverage\\lcov-report\\index.html
 
 ```
 
-
-
 The project uses the V8 coverage provider and generates text, HTML, and LCOV reports.
 
-
-
-\### Configured global coverage thresholds
-
-
+### Configured global coverage thresholds
 
 | Metric | Required |
 
@@ -316,11 +248,7 @@ The project uses the V8 coverage provider and generates text, HTML, and LCOV rep
 
 | Lines | 90% |
 
-
-
-\### Verified project-wide coverage
-
-
+### Verified project-wide coverage
 
 | Metric | Achieved |
 
@@ -334,19 +262,11 @@ The project uses the V8 coverage provider and generates text, HTML, and LCOV rep
 
 | Lines | 98.04% |
 
-
-
 All four configured global coverage thresholds passed.
 
-
-
-\## 8. Mutation Testing
-
-
+## 8. Mutation Testing
 
 Run StrykerJS:
-
-
 
 ```bash
 
@@ -354,35 +274,21 @@ npm run test:mutation
 
 ```
 
-
-
 Mutation testing evaluates the effectiveness of the test suite by introducing controlled changes to source code and checking whether the tests detect them.
-
-
 
 The project includes mutation-testing evidence for:
 
+- Q12: Scholarship eligibility rules.
 
+- Q13: First-order and higher-order eligibility mutants.
 
-\- Q12: Scholarship eligibility rules.
-
-\- Q13: First-order and higher-order eligibility mutants.
-
-\- Q14: Payment calculation and mutation score improvement.
-
-
+- Q14: Payment calculation and mutation score improvement.
 
 Mutation reports and analysis documents are stored in the `reports/` directory.
 
-
-
-\## 9. Verified Test Results
-
-
+## 9. Verified Test Results
 
 The main project test suite was executed successfully.
-
-
 
 | Result | Count |
 
@@ -398,11 +304,7 @@ The main project test suite was executed successfully.
 
 | Failed tests | 0 |
 
-
-
 The standalone Q2 submission was also executed independently:
-
-
 
 | Result | Count |
 
@@ -414,45 +316,22 @@ The standalone Q2 submission was also executed independently:
 
 | Failed tests | 0 |
 
-
-
 The Q2 tests are separate from the 297 main-suite tests.
 
-
-
-\## 10. GitHub Repository
-
-
+## 10. GitHub Repository
 
 Source code, tests, and tracked laboratory evidence are maintained in GitHub.
 
-
-
 Repository:
-
-
 
 https://github.com/kura458/Jest-Unit-Testing-Group4
 
-
-
-\## 11. Conclusion
-
-
+## 11. Conclusion
 
 This laboratory demonstrates practical application of automated testing techniques using Jest and StrykerJS.
 
-
-
 The project covers functional correctness, input validation, state management, test isolation, lifecycle management, code coverage, regression testing, and mutation testing.
-
-
 
 The verified main test suite achieved 297 passing tests across 13 test suites, with all configured global coverage thresholds satisfied.
 
-
-
 These practices help improve software reliability, maintainability, and confidence in application behavior.
-
-
-
