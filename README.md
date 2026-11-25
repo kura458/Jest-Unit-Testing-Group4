@@ -74,13 +74,39 @@ Jest-Unit-Testing/
 
 │   ├── coverage/
 
+│   │   └── admission.test.js
+
 │   ├── data-driven/
+
+│   │   └── resultProcessor.test.js
 
 │   ├── fixtures/
 
-│   ├── lifecycle/
+│   │   ├── scholarshipCases.js
+
+│   │   └── studentFixtures.js
 
 │   ├── unit/
+
+│   │   ├── applicationCategory.test.js
+
+│   │   ├── eligibility.test.js
+
+│   │   ├── enrollment.test.js
+
+│   │   ├── fakeDatabase.test.js
+
+│   │   ├── grading.test.js
+
+│   │   ├── payment.test.js
+
+│   │   ├── registration.test.js
+
+│   │   ├── scholarship.test.js
+
+│   │   ├── studentRepository.test.js
+
+│   │   └── tuition.test.js
 
 │   └── calculator.test.js
 
